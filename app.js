@@ -76,13 +76,3 @@ const want=new URLSearchParams(location.search).get("service");
 if(want&&[...f.s.options].some(o=>o.text===want))f.s.value=want;
 refresh();
 }
-
-/* consent: optional Google Fonts only */
-const FONT_URL="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap";
-const ck=$("#ck");
-function loadFonts(){if(document.getElementById("gf"))return;const l=document.createElement("link");l.id="gf";l.rel="stylesheet";l.href=FONT_URL;document.head.appendChild(l)}
-function getC(){try{return localStorage.getItem("cydnex-consent")}catch(_){return null}}
-function setC(v){try{localStorage.setItem("cydnex-consent",v)}catch(_){} ck.hidden=true;if(v==="yes")loadFonts()}
-if(getC()==="yes")loadFonts();else if(!getC())ck.hidden=false;
-$("#ck-yes").addEventListener("click",()=>setC("yes"));$("#ck-no").addEventListener("click",()=>setC("no"));
-$("#cset").addEventListener("click",()=>{ck.hidden=false;$("#ck-no").focus()});

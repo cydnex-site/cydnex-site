@@ -1,3 +1,6 @@
+/* self-hosted fonts (SIL OFL, see fonts/) */
+@font-face{font-family:"Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/inter.woff2) format("woff2")}
+@font-face{font-family:"Space Grotesk";font-style:normal;font-weight:300 700;font-display:swap;src:url(fonts/space-grotesk.woff2) format("woff2")}
 
 /* Cydnex theme: black, white and ocean teal (ocean teal). Dark is the default; light is the alternate. */
 :root{
@@ -314,3 +317,42 @@ footer .legal{margin-top:48px;padding-top:22px;border-top:1px solid rgba(207,227
 /* footer: brand block spans the full width on small screens so link columns stay on screen */
 @media(max-width:760px){footer .cols>div:first-child{grid-column:1/-1}footer .cols{gap:28px 24px}footer .cols>div{min-width:0}}
 @media(max-width:360px){footer .cols{grid-template-columns:1fr}}
+
+/* utility classes from former inline styles */
+.u-002535{margin-top:12px !important}
+.u-062d4a{margin-top:24px !important}
+.u-08a734{--d:.2s !important}
+.u-0a3b99{color:#dbeff1 !important;margin-top:14px !important}
+.u-0f8b66{padding-block:clamp(56px,7vw,96px) !important}
+.u-0fe51f{display:grid !important;gap:18px !important;justify-items:start !important}
+.u-1589c8{padding-top:clamp(48px,6vw,80px) !important}
+.u-1cdab0{font-weight:400 !important;color:var(--mut) !important}
+.u-2495b8{padding-bottom:0 !important}
+.u-2a154e{--d:.16s !important}
+.u-38ed6c{position:absolute !important}
+.u-3ae1f6{margin-top:20px !important}
+.u-478c51{margin-top:14px !important;font-size:24px !important}
+.u-4a909e{margin-top:18px !important}
+.u-522d6d{background:#0f6e78 !important}
+.u-53896a{margin-top:0 !important}
+.u-553a64{margin-top:14px !important}
+.u-5a0542{background:#b42318 !important}
+.u-690a5d{--w:36% !important;--c:var(--blue) !important}
+.u-82ef85{list-style:none !important;padding:0 !important;margin:0 !important}
+.u-84b224{background:#b54708 !important}
+.u-8525e9{stroke-dasharray:175 214 !important}
+.u-855fb8{margin-top:auto !important;padding-top:8px !important;font-size:14px !important}
+.u-aff49a{max-width:36ch !important;color:color-mix(in srgb,var(--bandfg) 78%,var(--band)) !important}
+.u-b0043e{margin-top:16px !important}
+.u-b07167{color:#7ed3d9 !important}
+.u-be9d16{--d:.08s !important}
+.u-c27889{--w:60% !important;--c:var(--sky) !important}
+.u-c5837e{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
+.u-cd3105{max-width:20ch !important;color:#fff !important}
+.u-d73101{background:#667085 !important}
+.u-dba1c6{min-height:44px !important;padding:0 20px !important;font-size:15px !important;color:var(--btnfg) !important}
+.u-dc23bb{background:#c4320a !important}
+.u-dc4afa{--w:12% !important;--c:var(--gi) !important}
+.u-e7a512{--d:.24s !important}
+.u-f7d924{color:var(--ink) !important}
+.u-fe9fbe{padding-block:clamp(64px,8vw,104px) !important}
